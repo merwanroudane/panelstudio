@@ -1,0 +1,1372 @@
+{
+ "static": [
+  [
+   "Description and pre-tests",
+   [
+    [
+     "Angrist, J. D. and W. K. Newey. 1991. Over-Identification Tests in Earnings Functions With Fixed Effects. Journal of Business & Economic Statistics 9(3): 317-323.",
+     "10.1080/07350015.1991.10509857"
+    ],
+    [
+     "Arellano, M. 1993. On the testing of correlated effects with panel data. Journal of Econometrics 59(1-2): 87-97.",
+     "10.1016/0304-4076(93)90040-C"
+    ],
+    [
+     "Bai, J. and P. Perron. 1998. Estimating and Testing Linear Models with Multiple Structural Changes. Econometrica 66(1): 47.",
+     "10.2307/2998540"
+    ],
+    [
+     "Bai, J. and S. Ng. 2004. A PANIC Attack on Unit Roots and Cointegration. Econometrica 72(4): 1127-1177.",
+     "10.1111/j.1468-0262.2004.00528.x"
+    ],
+    [
+     "Bailey, N., G. Kapetanios and M. H. Pesaran. 2016. Exponent of Cross-Sectional Dependence: Estimation and Inference. Journal of Applied Econometrics 31(6): 929-960.",
+     "10.1002/jae.2476"
+    ],
+    [
+     "Baltagi, B. H., Q. Feng and C. Kao. 2012. A Lagrange Multiplier test for cross-sectional dependence in a fixed effects panel data model. Journal of Econometrics 170(1): 164-177.",
+     "10.1016/j.jeconom.2012.04.004"
+    ],
+    [
+     "Belsley, D. A., E. Kuh and R. E. Welsch. 1980. Regression Diagnostics. Wiley Series in Probability and Statistics.",
+     "10.1002/0471725153"
+    ],
+    [
+     "Bersvendsen, T. and J. Ditzen. 2021. Testing for slope heterogeneity in Stata. The Stata Journal 21(1): 51-80.",
+     "10.1177/1536867X211000004"
+    ],
+    [
+     "Beyaztas, B. H., S. Bandyopadhyay and A. Mandal. 2021. A robust specification test in linear panel data models. arXiv 2104.07723.",
+     ""
+    ],
+    [
+     "Blomquist, J. and J. Westerlund. 2013. Testing slope homogeneity in large panels with serial correlation. Economics Letters 121(3): 374-378.",
+     "10.1016/j.econlet.2013.09.012"
+    ],
+    [
+     "Breusch, T. S. and A. R. Pagan. 1980. The Lagrange Multiplier Test and its Applications to Model Specification in Econometrics. The Review of Economic Studies 47(1): 239.",
+     "10.2307/2297111"
+    ],
+    [
+     "Carrion-i-Silvestre, J. L., T. Del Barrio-Castro and E. López-Bazo. 2005. Breaking the panels: An application to the GDP per capita. The Econometrics Journal 8(2): 159-175.",
+     "10.1111/j.1368-423X.2005.00158.x"
+    ],
+    [
+     "Choi, I. 2001. Unit root tests for panel data. Journal of International Money and Finance 20(2): 249-272.",
+     "10.1016/S0261-5606(00)00048-6"
+    ],
+    [
+     "Cook, R. D. 1977. Detection of Influential Observation in Linear Regression. Technometrics 19(1): 15-18.",
+     "10.1080/00401706.1977.10489493"
+    ],
+    [
+     "Ditzen, J., Y. Karavias and J. Westerlund. 2025. Multiple Structural Breaks in Interactive Effects Panel Data Models. Journal of Applied Econometrics 40(1): 74-88.",
+     "10.1002/jae.3097"
+    ],
+    [
+     "Efron, B. 1987. Better Bootstrap Confidence Intervals. Journal of the American Statistical Association 82(397): 171-185.",
+     "10.1080/01621459.1987.10478410"
+    ],
+    [
+     "Farrar, D. E. and R. R. Glauber. 1967. Multicollinearity in Regression Analysis: The Problem Revisited. The Review of Economics and Statistics 49(1): 92.",
+     "10.2307/1937887"
+    ],
+    [
+     "Gumedze, F. N., S. J. Welham, B. J. Gogel and R. Thompson. 2010. A variance shift model for detection of outliers in the linear mixed model. Computational Statistics & Data Analysis 54(9): 2128-2144.",
+     "10.1016/j.csda.2010.03.019"
+    ],
+    [
+     "Hadri, K. 2000. Testing for stationarity in heterogeneous panel data. The Econometrics Journal 3(2): 148-161.",
+     "10.1111/1368-423X.00043"
+    ],
+    [
+     "Hausman, J. A. 1978. Specification Tests in Econometrics. Econometrica 46(6): 1251.",
+     "10.2307/1913827"
+    ],
+    [
+     "Honda, Y. 1985. Testing the Error Components Model with Non-Normal Disturbances. The Review of Economic Studies 52(4): 681.",
+     "10.2307/2297739"
+    ],
+    [
+     "Im, K. S., J. Lee and M. Tieslau. 2005. Panel LM Unit-root Tests with Level Shifts. Oxford Bulletin of Economics and Statistics 67(3): 393-419.",
+     "10.1111/j.1468-0084.2005.00125.x"
+    ],
+    [
+     "Im, K. S., M. H. Pesaran and Y. Shin. 2003. Testing for unit roots in heterogeneous panels. Journal of Econometrics 115(1): 53-74.",
+     "10.1016/S0304-4076(03)00092-7"
+    ],
+    [
+     "Juodis, A. and S. Reese. 2022. The Incidental Parameters Problem in Testing for Remaining Cross-Section Correlation. Journal of Business & Economic Statistics 40(3): 1191-1203.",
+     "10.1080/07350015.2021.1906687"
+    ],
+    [
+     "Karavias, Y., P. K. Narayan and J. Westerlund. 2023. Structural Breaks in Interactive Effects Panels and the Stock Market Reaction to COVID-19. Journal of Business & Economic Statistics 41(3): 653-666.",
+     "10.1080/07350015.2022.2053690"
+    ],
+    [
+     "Levin, A., C. F. Lin and C. S. Chu. 2002. Unit root tests in panel data: asymptotic and finite-sample properties. Journal of Econometrics 108(1): 1-24.",
+     "10.1016/S0304-4076(01)00098-7"
+    ],
+    [
+     "Mundlak, Y. 1978. On the Pooling of Time Series and Cross Section Data. Econometrica 46(1): 69.",
+     "10.2307/1913646"
+    ],
+    [
+     "Oster, E. 2019. Unobservable Selection and Coefficient Stability: Theory and Evidence. Journal of Business & Economic Statistics 37(2): 187-204.",
+     "10.1080/07350015.2016.1227711"
+    ],
+    [
+     "Pesaran, M. H. 2007. A simple panel unit root test in the presence of cross-section dependence. Journal of Applied Econometrics 22(2): 265-312.",
+     "10.1002/jae.951"
+    ],
+    [
+     "Pesaran, M. H. 2015. Testing Weak Cross-Sectional Dependence in Large Panels. Econometric Reviews 34(6-10): 1089-1117.",
+     "10.1080/07474938.2014.956623"
+    ],
+    [
+     "Pesaran, M. H. and T. Yamagata. 2008. Testing slope homogeneity in large panels. Journal of Econometrics 142(1): 50-93.",
+     "10.1016/j.jeconom.2007.05.010"
+    ],
+    [
+     "Pesaran, M. H. and Y. Xie. 2021. A Bias-Corrected CD Test for Error Cross-Sectional Dependence in Panel Data Models with Latent Factors. SSRN working paper.",
+     "10.2139/ssrn.3904536"
+    ],
+    [
+     "Simonsohn, U., J. P. Simmons and L. D. Nelson. 2020. Specification curve analysis. Nature Human Behaviour 4(11): 1208-1214.",
+     "10.1038/s41562-020-0912-z"
+    ],
+    [
+     "Verardi, V. and C. Croux. 2009. Robust Regression in Stata. The Stata Journal 9(3): 439-453.",
+     "10.1177/1536867X0900900306"
+    ],
+    [
+     "Welch, B. L. 1951. On the comparison of several mean values: an alternative approach. Biometrika 38(3-4): 330-336.",
+     "10.1093/biomet/38.3-4.330"
+    ],
+    [
+     "Yang, J., J. Wei and B. Cai. 2022. Quantile unit root inference for panel data with common shocks. Economics Letters 219: 110809.",
+     "10.1016/j.econlet.2022.110809"
+    ]
+   ]
+  ],
+  [
+   "Static models",
+   [
+    [
+     "Amemiya, T. and T. E. MaCurdy. 1986. Instrumental-Variable Estimation of an Error-Components Model. Econometrica 54(4): 869.",
+     "10.2307/1912840"
+    ],
+    [
+     "Bai, J. 2009. Panel Data Models With Interactive Fixed Effects. Econometrica 77(4): 1229-1279.",
+     "10.3982/ECTA6135"
+    ],
+    [
+     "Baltagi, B. H. 2021. Econometric Analysis of Panel Data. 6th edition. Springer.",
+     ""
+    ],
+    [
+     "Baltagi, B. H. and P. X. Wu. 1999. Unequally spaced panel data regressions with AR(1) disturbances. Econometric Theory 15(6): 814-823.",
+     "10.1017/S0266466699156020"
+    ],
+    [
+     "Beck, N. and J. N. Katz. 1995. What To Do (and Not to Do) with Time-Series Cross-Section Data. American Political Science Review 89(3): 634-647.",
+     "10.2307/2082979"
+    ],
+    [
+     "Breusch, T. S. and A. R. Pagan. 1979. A Simple Test for Heteroscedasticity and Random Coefficient Variation. Econometrica 47(5): 1287.",
+     "10.2307/1911963"
+    ],
+    [
+     "Brüderl, J. and V. Ludwig. 2015. Fixed-effects panel regression. In: The SAGE Handbook of Regression Analysis and Causal Inference. SAGE.",
+     "10.4135/9781446288146.n15"
+    ],
+    [
+     "Cameron, A. C., J. B. Gelbach and D. L. Miller. 2008. Bootstrap-Based Improvements for Inference with Clustered Errors. Review of Economics and Statistics 90(3): 414-427.",
+     "10.1162/rest.90.3.414"
+    ],
+    [
+     "Dhaene, G. and K. Jochmans. 2015. Split-panel Jackknife Estimation of Fixed-effect Models. The Review of Economic Studies 82(3): 991-1030.",
+     "10.1093/restud/rdv007"
+    ],
+    [
+     "Driscoll, J. C. and A. C. Kraay. 1998. Consistent Covariance Matrix Estimation with Spatially Dependent Panel Data. Review of Economics and Statistics 80(4): 549-560.",
+     "10.1162/003465398557825"
+    ],
+    [
+     "Everaert, G. and L. Pozzi. 2007. Bootstrap-based bias correction for dynamic panels. Journal of Economic Dynamics and Control 31(4): 1160-1184.",
+     "10.1016/j.jedc.2006.04.006"
+    ],
+    [
+     "Fama, E. F. and J. D. MacBeth. 1973. Risk, Return, and Equilibrium: Empirical Tests. Journal of Political Economy 81(3): 607-636.",
+     "10.1086/260061"
+    ],
+    [
+     "Hausman, J. A. and W. E. Taylor. 1981. Panel Data and Unobservable Individual Effects. Econometrica 49(6): 1377.",
+     "10.2307/1911406"
+    ],
+    [
+     "Kiviet, J. F. 1995. On bias, inconsistency, and efficiency of various estimators in dynamic panel data models. Journal of Econometrics 68(1): 53-78.",
+     "10.1016/0304-4076(94)01643-E"
+    ],
+    [
+     "Koenker, R. 1981. A note on studentizing a test for heteroscedasticity. Journal of Econometrics 17(1): 107-112.",
+     "10.1016/0304-4076(81)90062-2"
+    ],
+    [
+     "Pesaran, M. H. and Q. Zhou. 2018. Estimation of time-invariant effects in static panel data models. Econometric Reviews 37(10): 1137-1171.",
+     "10.1080/07474938.2016.1222225"
+    ],
+    [
+     "Plümper, T. and V. E. Troeger. 2007. Efficient Estimation of Time-Invariant and Rarely Changing Variables in Finite Sample Panel Analyses with Unit Fixed Effects. Political Analysis 15(2): 124-139.",
+     "10.1093/pan/mpm002"
+    ],
+    [
+     "Roy, S. N. 1957. Some Aspects of Multivariate Analysis. Wiley.",
+     ""
+    ],
+    [
+     "Rüttenauer, T. and V. Ludwig. 2023. Fixed effects individual slopes: accounting and testing for heterogeneous effects in panel data or other multilevel models. Sociological Methods & Research 52(1): 43-84.",
+     "10.1177/0049124120926211"
+    ],
+    [
+     "Suits, D. B. 1984. Dummy Variables: Mechanics V. Interpretation. The Review of Economics and Statistics 66(1): 177.",
+     "10.2307/1924713"
+    ],
+    [
+     "Swamy, P. A. V. B. 1970. Efficient Inference in a Random Coefficient Regression Model. Econometrica 38(2): 311.",
+     "10.2307/1913012"
+    ],
+    [
+     "Swamy, P. A. V. B. and S. S. Arora. 1972. The Exact Finite Sample Properties of the Estimators of Coefficients in the Error Components Regression Models. Econometrica 40(2): 261.",
+     "10.2307/1909405"
+    ],
+    [
+     "White, H. 1980. A Heteroskedasticity-Consistent Covariance Matrix Estimator and a Direct Test for Heteroskedasticity. Econometrica 48(4): 817.",
+     "10.2307/1912934"
+    ],
+    [
+     "Wooldridge, J. M. 2005. Fixed-Effects and Related Estimators for Correlated Random-Coefficient and Treatment-Effect Panel Data Models. Review of Economics and Statistics 87(2): 385-390.",
+     "10.1162/0034653053970320"
+    ],
+    [
+     "Wooldridge, J. M. 2010. Econometric Analysis of Cross Section and Panel Data. 2nd edition. MIT Press.",
+     ""
+    ],
+    [
+     "Zellner, A. 1962. An Efficient Method of Estimating Seemingly Unrelated Regressions and Tests for Aggregation Bias. Journal of the American Statistical Association 57(298): 348-368.",
+     "10.1080/01621459.1962.10480664"
+    ]
+   ]
+  ],
+  [
+   "Beyond a common slope",
+   [
+    [
+     "Allison, P. D. 2019. Asymmetric Fixed-effects Models for Panel Data. Socius: Sociological Research for a Dynamic World 5.",
+     "10.1177/2378023119826441"
+    ],
+    [
+     "Aquaro, M. and P. Čížek. 2013. One-step robust estimation of fixed-effects panel data models. Computational Statistics & Data Analysis 57(1): 536-548.",
+     "10.1016/j.csda.2012.07.003"
+    ],
+    [
+     "Belloni, A., V. Chernozhukov, C. Hansen and D. Kozbur. 2016. Inference in High-Dimensional Panel Models With an Application to Gun Control. Journal of Business & Economic Statistics 34(4): 590-605.",
+     "10.1080/07350015.2015.1102733"
+    ],
+    [
+     "Bramati, M. C. and C. Croux. 2007. Robust estimators for the fixed effects panel data model. The Econometrics Journal 10(3): 521-540.",
+     "10.1111/j.1368-423X.2007.00220.x"
+    ],
+    [
+     "Canay, I. A. 2011. A simple approach to quantile regression for panel data. The Econometrics Journal 14(3): 368-386.",
+     "10.1111/j.1368-423X.2011.00349.x"
+    ],
+    [
+     "Casas, I., J. Gao, B. Peng and S. Xie. 2021. Time-varying income elasticities of healthcare expenditure for the OECD and Eurozone. Journal of Applied Econometrics 36(3): 328-345.",
+     "10.1002/jae.2809"
+    ],
+    [
+     "Galvao, A. F. and K. Kato. 2016. Smoothed quantile regression for panel data. Journal of Econometrics 193(1): 92-112.",
+     "10.1016/j.jeconom.2016.01.008"
+    ],
+    [
+     "Hoerl, A. E. and R. W. Kennard. 1970. Ridge Regression: Biased Estimation for Nonorthogonal Problems. Technometrics 12(1): 55-67.",
+     "10.1080/00401706.1970.10488634"
+    ],
+    [
+     "Koch, N., L. Naumann, F. Pretis, N. Ritter and M. Schwarz. 2022. Attributing agnostically detected large reductions in road CO2 emissions to policy mixes. Nature Energy 7(9): 844-853.",
+     "10.1038/s41560-022-01095-6"
+    ],
+    [
+     "Koenker, R. 2004. Quantile regression for longitudinal data. Journal of Multivariate Analysis 91(1): 74-89.",
+     "10.1016/j.jmva.2004.05.006"
+    ],
+    [
+     "Li, D., J. Chen and J. Gao. 2011. Non-parametric time-varying coefficient panel data models with fixed effects. The Econometrics Journal 14(3): 387-408.",
+     "10.1111/j.1368-423X.2011.00350.x"
+    ],
+    [
+     "Machado, J. A. F. and J. M. C. Santos Silva. 2019. Quantiles via moments. Journal of Econometrics 213(1): 145-173.",
+     "10.1016/j.jeconom.2019.04.009"
+    ],
+    [
+     "Pretis, F. and M. Schwarz. 2022. Discovering What Mattered: Detecting Unknown Treatment as Breaks in Panel Models. SSRN working paper.",
+     "10.2139/ssrn.4022745"
+    ],
+    [
+     "Thombs, R. P., X. Huang and J. B. Fitzgerald. 2022. What Goes Up Might Not Come Down: Modeling Directional Asymmetry with Large-N, Large-T Data. Sociological Methodology 52(1): 1-29.",
+     "10.1177/00811750211046307"
+    ],
+    [
+     "Tibshirani, R. 1996. Regression Shrinkage and Selection Via the Lasso. Journal of the Royal Statistical Society Series B: Statistical Methodology 58(1): 267-288.",
+     "10.1111/j.2517-6161.1996.tb02080.x"
+    ],
+    [
+     "York, R. and R. Light. 2017. Directional Asymmetry in Sociological Analyses. Socius: Sociological Research for a Dynamic World 3.",
+     "10.1177/2378023117697180"
+    ]
+   ]
+  ],
+  [
+   "Endogenous regressors",
+   [
+    [
+     "Baltagi, B. H. 1981. Simultaneous equations with error components. Journal of Econometrics 17(2): 189-200.",
+     "10.1016/0304-4076(81)90026-9"
+    ],
+    [
+     "Conley, T. G., C. B. Hansen and P. E. Rossi. 2012. Plausibly Exogenous. Review of Economics and Statistics 94(1): 260-272.",
+     "10.1162/REST_a_00139"
+    ],
+    [
+     "Kiviet, J. F. 2020. Testing the impossible: Identifying exclusion restrictions. Journal of Econometrics 218(2): 294-316.",
+     "10.1016/j.jeconom.2020.04.018"
+    ],
+    [
+     "Kleibergen, F. and R. Paap. 2006. Generalized reduced rank tests using the singular value decomposition. Journal of Econometrics 133(1): 97-126.",
+     "10.1016/j.jeconom.2005.02.011"
+    ],
+    [
+     "Lewbel, A. 2012. Using Heteroscedasticity to Identify and Estimate Mismeasured and Endogenous Regressor Models. Journal of Business & Economic Statistics 30(1): 67-80.",
+     "10.1080/07350015.2012.643126"
+    ],
+    [
+     "Montiel Olea, J. L. and C. Pflueger. 2013. A Robust Test for Weak Instruments. Journal of Business & Economic Statistics 31(3): 358-369.",
+     "10.1080/00401706.2013.806694"
+    ],
+    [
+     "Sanderson, E. and F. Windmeijer. 2016. A weak instrument F-test in linear IV models with multiple endogenous variables. Journal of Econometrics 190(2): 212-221.",
+     "10.1016/j.jeconom.2015.06.004"
+    ]
+   ]
+  ],
+  [
+   "Dynamic panels",
+   [
+    [
+     "Ahn, S. C. and P. Schmidt. 1995. Efficient estimation of models for dynamic panel data. Journal of Econometrics 68(1): 5-27.",
+     "10.1016/0304-4076(94)01641-C"
+    ],
+    [
+     "Anderson, T. W. and C. Hsiao. 1982. Formulation and estimation of dynamic models using panel data. Journal of Econometrics 18(1): 47-82.",
+     "10.1016/0304-4076(82)90095-1"
+    ],
+    [
+     "Andrews, D. W. K. and B. Lu. 2001. Consistent model and moment selection procedures for GMM estimation with application to dynamic panel data models. Journal of Econometrics 101(1): 123-164.",
+     "10.1016/S0304-4076(00)00077-4"
+    ],
+    [
+     "Arellano, M. and S. Bond. 1991. Some Tests of Specification for Panel Data: Monte Carlo Evidence and an Application to Employment Equations. The Review of Economic Studies 58(2): 277.",
+     "10.2307/2297968"
+    ],
+    [
+     "Blundell, R. and S. Bond. 1998. Initial conditions and moment restrictions in dynamic panel data models. Journal of Econometrics 87(1): 115-143.",
+     "10.1016/S0304-4076(98)00009-8"
+    ],
+    [
+     "Breitung, J., S. Kripfganz and K. Hayakawa. 2022. Bias-corrected method of moments estimators for dynamic panel data models. Econometrics and Statistics 24: 116-132.",
+     "10.1016/j.ecosta.2021.07.001"
+    ],
+    [
+     "Bruno, G. S. F. 2005. Estimation and Inference in Dynamic Unbalanced Panel-data Models with a Small Number of Individuals. The Stata Journal 5(4): 473-500.",
+     "10.1177/1536867X0500500401"
+    ],
+    [
+     "De Vos, I., G. Everaert and I. Ruyssen. 2015. Bootstrap-based Bias Correction and Inference for Dynamic Panels with Fixed Effects. The Stata Journal 15(4): 986-1018.",
+     "10.1177/1536867X1501500404"
+    ],
+    [
+     "De Wachter, S. and E. Tzavalis. 2012. Detection of structural breaks in linear dynamic panel data models. Computational Statistics & Data Analysis 56(11): 3020-3034.",
+     "10.1016/j.csda.2012.02.025"
+    ],
+    [
+     "Han, C. and P. C. B. Phillips. 2010. GMM estimation for dynamic panels with fixed effects and strong instruments at unity. Econometric Theory 26(1): 119-151.",
+     "10.1017/S026646660909063X"
+    ],
+    [
+     "Han, C., P. C. B. Phillips and D. Sul. 2014. X-differencing and dynamic panel model estimation. Econometric Theory 30(1): 201-251.",
+     "10.1017/S0266466613000170"
+    ],
+    [
+     "Hsiao, C., M. H. Pesaran and A. K. Tahmiscioglu. 2002. Maximum likelihood estimation of fixed effects dynamic panel data models covering short time periods. Journal of Econometrics 109(1): 107-150.",
+     "10.1016/S0304-4076(01)00143-9"
+    ],
+    [
+     "Juodis, A. and V. Sarafidis. 2022. A Linear Estimator for Factor-Augmented Fixed-T Panels With Endogenous Regressors. Journal of Business & Economic Statistics 40(1): 1-15.",
+     "10.1080/07350015.2020.1766469"
+    ],
+    [
+     "Kripfganz, S. and V. Sarafidis. 2021. Instrumental-variable estimation of large-T panel-data models with common factors. The Stata Journal 21(3): 659-686.",
+     "10.1177/1536867X211045558"
+    ],
+    [
+     "Lee, Y. J. 2014. Testing a linear dynamic panel data model against nonlinear alternatives. Journal of Econometrics 178: 146-166.",
+     "10.1016/j.jeconom.2013.08.013"
+    ],
+    [
+     "Magazzini, L. and G. Calzolari. 2020. Testing initial conditions in dynamic panel data models. Econometric Reviews 39(2): 115-134.",
+     "10.1080/07474938.2019.1690194"
+    ],
+    [
+     "Norkutė, M., V. Sarafidis, T. Yamagata and G. Cui. 2021. Instrumental variable estimation of dynamic linear panel data models with defactored regressors and a multifactor error structure. Journal of Econometrics 220(2): 416-446.",
+     "10.1016/j.jeconom.2020.04.008"
+    ],
+    [
+     "Okui, R. and T. Yanagi. 2019. Panel data analysis with heterogeneous dynamics. Journal of Econometrics 212(2): 451-475.",
+     "10.1016/j.jeconom.2019.04.036"
+    ],
+    [
+     "Okui, R. and T. Yanagi. 2020. Kernel estimation for panel data with heterogeneous dynamics. The Econometrics Journal 23(1): 156-175.",
+     "10.1093/ectj/utz019"
+    ],
+    [
+     "Roodman, D. 2009. A Note on the Theme of Too Many Instruments. Oxford Bulletin of Economics and Statistics 71(1): 135-158.",
+     "10.1111/j.1468-0084.2008.00542.x"
+    ],
+    [
+     "Williams, R., P. D. Allison and E. Moral-Benito. 2018. Linear Dynamic Panel-data Estimation Using Maximum Likelihood and Structural Equation Modeling. The Stata Journal 18(2): 293-326.",
+     "10.1177/1536867X1801800201"
+    ],
+    [
+     "Windmeijer, F. 2005. A finite sample correction for the variance of linear efficient two-step GMM estimators. Journal of Econometrics 126(1): 25-51.",
+     "10.1016/j.jeconom.2004.02.005"
+    ]
+   ]
+  ],
+  [
+   "Residual diagnostics",
+   [
+    [
+     "Alejo, J., A. Galvao, G. Montes-Rojas and W. Sosa-Escudero. 2015. Tests for Normality in Linear Panel-data Models. The Stata Journal 15(3): 822-832.",
+     "10.1177/1536867X1501500314"
+    ],
+    [
+     "Baltagi, B. H. and Q. Li. 1995. Testing AR(1) against MA(1) disturbances in an error component model. Journal of Econometrics 68(1): 133-151.",
+     "10.1016/0304-4076(94)01646-H"
+    ],
+    [
+     "Born, B. and J. Breitung. 2016. Testing for Serial Correlation in Fixed-Effects Panel Data Models. Econometric Reviews 35(7): 1290-1316.",
+     "10.1080/07474938.2014.976524"
+    ],
+    [
+     "DeBenedictis, L. F. and D. E. A. Giles. 1998. Diagnostic testing in econometrics: variable addition, RESET, and Fourier approximations. In: Handbook of Applied Economic Statistics. Marcel Dekker.",
+     ""
+    ],
+    [
+     "Drukker, D. M. 2003. Testing for Serial Correlation in Linear Panel-data Models. The Stata Journal 3(2): 168-177.",
+     "10.1177/1536867X0300300206"
+    ],
+    [
+     "Galvao, A. F., G. Montes-Rojas, W. Sosa-Escudero and L. Wang. 2013. Tests for skewness and kurtosis in the one-way error component model. Journal of Multivariate Analysis 122: 35-52.",
+     "10.1016/j.jmva.2013.07.002"
+    ],
+    [
+     "Juhl, T. and W. Sosa-Escudero. 2014. Testing for heteroskedasticity in fixed effects models. Journal of Econometrics 178: 484-494.",
+     "10.1016/j.jeconom.2013.07.005"
+    ],
+    [
+     "Kézdi, G. 2003. Robust standard error estimation in fixed-effects panel models. Hungarian Statistical Review 9: 95-116.",
+     ""
+    ],
+    [
+     "Montes-Rojas, G. and W. Sosa-Escudero. 2011. Robust tests for heteroskedasticity in the one-way error components model. Journal of Econometrics 160(2): 300-310.",
+     "10.1016/j.jeconom.2010.09.010"
+    ]
+   ]
+  ]
+ ],
+ "ardl": [
+  [
+   "Before the model: dependence, unit roots, cointegration",
+   [
+    [
+     "Bai, J., and Ng, S. 2004. A PANIC Attack on Unit Roots and Cointegration. Econometrica 72(4): 1127-1177.",
+     "10.1111/j.1468-0262.2004.00528.x"
+    ],
+    [
+     "Bailey, N., Kapetanios, G., and Pesaran, M. H. 2016. Exponent of Cross-Sectional Dependence: Estimation and Inference. Journal of Applied Econometrics 31(6): 929-960.",
+     "10.1002/jae.2476"
+    ],
+    [
+     "Bailey, N., Kapetanios, G., and Pesaran, M. H. 2019. Exponent of Cross-sectional Dependence for Residuals. Sankhya B 81(S1): 46-102.",
+     "10.1007/s13571-019-00196-9"
+    ],
+    [
+     "Banerjee, A., and Carrion-i-Silvestre, J. L. 2015. Cointegration in Panel Data with Structural Breaks and Cross-Section Dependence. Journal of Applied Econometrics 30(1): 1-23.",
+     "10.1002/jae.2348"
+    ],
+    [
+     "Bersvendsen, T., and Ditzen, J. 2021. Testing for slope heterogeneity in Stata. Stata Journal 21(1): 51-80.",
+     "10.1177/1536867X211000004"
+    ],
+    [
+     "Blomquist, J., and Westerlund, J. 2013. Testing slope homogeneity in large panels with serial correlation. Economics Letters 121(3): 374-378.",
+     "10.1016/j.econlet.2013.09.012"
+    ],
+    [
+     "Breitung, J. 2005. A Parametric approach to the Estimation of Cointegration Vectors in Panel Data. Econometric Reviews 24(2): 151-173.",
+     "10.1081/ETC-200067895"
+    ],
+    [
+     "Carrion-i-Silvestre, J. L., Del Barrio-Castro, T., and López-Bazo, E. 2005. Breaking the panels: An application to the GDP per capita. The Econometrics Journal 8(2): 159-175.",
+     "10.1111/j.1368-423X.2005.00158.x"
+    ],
+    [
+     "Im, K. S., Lee, J., and Tieslau, M. 2005. Panel LM Unit-root Tests with Level Shifts. Oxford Bulletin of Economics and Statistics 67(3): 393-419.",
+     "10.1111/j.1468-0084.2005.00125.x"
+    ],
+    [
+     "Im, K. S., Pesaran, M. H., and Shin, Y. 2003. Testing for unit roots in heterogeneous panels. Journal of Econometrics 115(1): 53-74.",
+     "10.1016/S0304-4076(03)00092-7"
+    ],
+    [
+     "Juodis, A., and Reese, S. 2022. The Incidental Parameters Problem in Testing for Remaining Cross-Section Correlation. Journal of Business & Economic Statistics 40(3): 1191-1203.",
+     "10.1080/07350015.2021.1906687"
+    ],
+    [
+     "Kao, C. 1999. Spurious regression and residual-based tests for cointegration in panel data. Journal of Econometrics 90(1): 1-44.",
+     "10.1016/S0304-4076(98)00023-2"
+    ],
+    [
+     "Karaman Örsal, D. D., and Arsova, A. 2017. Meta-analytic cointegrating rank tests for dependent panels. Econometrics and Statistics 2: 61-72.",
+     "10.1016/j.ecosta.2016.10.001"
+    ],
+    [
+     "Larsson, R., Lyhagen, J., and Löthgren, M. 2001. Likelihood-based cointegration tests in heterogeneous panels. The Econometrics Journal 4(1): 109-142.",
+     "10.1111/1368-423X.00059"
+    ],
+    [
+     "Omay, T., Emirmahmutoglu, F., and Denaux, Z. S. 2017. Nonlinear error correction based cointegration test in panel data. Economics Letters 157: 1-4.",
+     "10.1016/j.econlet.2017.05.017"
+    ],
+    [
+     "Pedroni, P. 2004. Panel cointegration: asymptotic and finite sample properties of pooled time series tests with an application to the PPP hypothesis. Econometric Theory 20(3): 597-625.",
+     "10.1017/S0266466604203073"
+    ],
+    [
+     "Pesaran, M. H. 2007. A simple panel unit root test in the presence of cross-section dependence. Journal of Applied Econometrics 22(2): 265-312.",
+     "10.1002/jae.951"
+    ],
+    [
+     "Pesaran, M. H. 2015. Testing Weak Cross-Sectional Dependence in Large Panels. Econometric Reviews 34(6-10): 1089-1117.",
+     "10.1080/07474938.2014.956623"
+    ],
+    [
+     "Pesaran, M. H., and Yamagata, T. 2008. Testing slope homogeneity in large panels. Journal of Econometrics 142(1): 50-93.",
+     "10.1016/j.jeconom.2007.05.010"
+    ],
+    [
+     "Pesaran, M. H., Shin, Y., and Smith, R. P. 1999. Pooled Mean Group Estimation of Dynamic Heterogeneous Panels. Journal of the American Statistical Association 94(446): 621-634.",
+     "10.1080/01621459.1999.10474156"
+    ],
+    [
+     "Westerlund, J. 2007. Testing for Error Correction in Panel Data. Oxford Bulletin of Economics and Statistics 69(6): 709-748.",
+     "10.1111/j.1468-0084.2007.00477.x"
+    ],
+    [
+     "Westerlund, J. 2008. Panel cointegration tests of the Fisher effect. Journal of Applied Econometrics 23(2): 193-233.",
+     "10.1002/jae.967"
+    ],
+    [
+     "Westerlund, J., and Edgerton, D. L. 2008. A Simple Test for Cointegration in Dependent Panels with Structural Breaks. Oxford Bulletin of Economics and Statistics 70(5): 665-704.",
+     "10.1111/j.1468-0084.2008.00513.x"
+    ],
+    [
+     "Yang, J., Wei, J., and Cai, B. 2022. Quantile unit root inference for panel data with common shocks. Economics Letters 219: 110809.",
+     "10.1016/j.econlet.2022.110809"
+    ]
+   ]
+  ],
+  [
+   "Panel ARDL: PMG, MG, nonlinear, Fourier, SUR, bias corrections",
+   [
+    [
+     "Arif, M. A., and Furuoka, F. 2026. Seemingly Unrelated Cointegrating Regressions with Autoregressive Distributed Lag Dynamics: Estimation, Bounds Testing, and Cross-Equation Inference. Working paper.",
+     "10.21203/rs.3.rs-9237078/v1"
+    ],
+    [
+     "Blackburne, E. F., and Frank, M. W. 2007. Estimation of Nonstationary Heterogeneous Panels. Stata Journal 7(2): 197-208.",
+     "10.1177/1536867X0700700204"
+    ],
+    [
+     "Chudik, A., Mohaddes, K., Pesaran, M. H., and Raissi, M. 2017. Is There a Debt-Threshold Effect on Output Growth? Review of Economics and Statistics 99(1): 135-150.",
+     "10.1162/REST_a_00593"
+    ],
+    [
+     "Dhaene, G., and Jochmans, K. 2015. Split-panel Jackknife Estimation of Fixed-effect Models. The Review of Economic Studies 82(3): 991-1030.",
+     "10.1093/restud/rdv007"
+    ],
+    [
+     "Enders, W., and Lee, J. 2012. A Unit Root Test Using a Fourier Series to Approximate Smooth Breaks. Oxford Bulletin of Economics and Statistics 74(4): 574-599.",
+     "10.1111/j.1468-0084.2011.00662.x"
+    ],
+    [
+     "Guliyev, H. 2025. Heterogeneous panel data model with sharp and smooth changes: Testing green growth hypothesis in G7 countries. Innovation and Green Development 4(3): 100245.",
+     "10.1016/j.igd.2025.100245"
+    ],
+    [
+     "Hsiao, C., Pesaran, M. H., and Tahmiscioglu, A. K. 1999. Bayes estimation of short-run coefficients in dynamic panel data models. Analysis of Panels and Limited Dependent Variable Models: 268-296.",
+     "10.1017/CBO9780511493140.013"
+    ],
+    [
+     "Kahn, M. E., Mohaddes, K., Ng, R. N., Pesaran, M. H., Raissi, M., and Yang, J. C. 2021. Long-term macroeconomic effects of climate change: A cross-country analysis. Energy Economics 104: 105624.",
+     "10.1016/j.eneco.2021.105624"
+    ],
+    [
+     "Kiviet, J. F., and Phillips, G. D. 1993. Alternative Bias Approximations in Regressions with a Lagged-Dependent Variable. Econometric Theory 9(1): 62-80.",
+     "10.1017/S0266466600007337"
+    ],
+    [
+     "McNown, R., Sam, C. Y., and Goh, S. K. 2018. Bootstrapping the autoregressive distributed lag test for cointegration. Applied Economics 50(13): 1509-1521.",
+     "10.1080/00036846.2017.1366643"
+    ],
+    [
+     "Narayan, P. K. 2005. The saving and investment nexus for China: evidence from cointegration tests. Applied Economics 37(17): 1979-1990.",
+     "10.1080/00036840500278103"
+    ],
+    [
+     "Pesaran, M. H., and Smith, R. 1995. Estimating long-run relationships from dynamic heterogeneous panels. Journal of Econometrics 68(1): 79-113.",
+     "10.1016/0304-4076(94)01644-F"
+    ],
+    [
+     "Pesaran, M. H., Shin, Y., and Smith, R. J. 2001. Bounds testing approaches to the analysis of level relationships. Journal of Applied Econometrics 16(3): 289-326.",
+     "10.1002/jae.616"
+    ],
+    [
+     "Salisu, A. A., and Isah, K. O. 2017. Revisiting the oil price and stock market nexus: A nonlinear Panel ARDL approach. Economic Modelling 66: 258-271.",
+     "10.1016/j.econmod.2017.07.010"
+    ],
+    [
+     "Shin, Y., Yu, B., and Greenwood-Nimmo, M. 2014. Modelling Asymmetric Cointegration and Dynamic Multipliers in a Nonlinear ARDL Framework. Festschrift in Honor of Peter Schmidt: 281-314.",
+     "10.1007/978-1-4899-8008-3_9"
+    ],
+    [
+     "Zellner, A. 1962. An Efficient Method of Estimating Seemingly Unrelated Regressions and Tests for Aggregation Bias. Journal of the American Statistical Association 57(298): 348-368.",
+     "10.1080/01621459.1962.10480664"
+    ]
+   ]
+  ],
+  [
+   "Cross-section averages and long-run estimators",
+   [
+    [
+     "Ahn, S. C., and Horenstein, A. R. 2013. Eigenvalue Ratio Test for the Number of Factors. Econometrica 81(3): 1203-1227.",
+     "10.3982/ECTA8968"
+    ],
+    [
+     "Bai, Y., Marcellino, M., and Kapetanios, G. 2026. Mean group instrumental variable estimation of time-varying large heterogeneous panels with endogenous regressors. Econometrics and Statistics 37: 26-41.",
+     "10.1016/j.ecosta.2023.06.004"
+    ],
+    [
+     "Baltagi, B. H., Feng, Q., and Kao, C. 2016. Estimation of heterogeneous panels with structural breaks. Journal of Econometrics 191(1): 176-195.",
+     "10.1016/j.jeconom.2015.03.048"
+    ],
+    [
+     "Choi, C. Y., and Chudik, A. 2026. Mean group distributed lag estimation of impulse response functions in large panels. Econometric Reviews: 1-24.",
+     "10.1080/07474938.2026.2757095"
+    ],
+    [
+     "Chudik, A., and Pesaran, M. H. 2015. Common correlated effects estimation of heterogeneous dynamic panel data models with weakly exogenous regressors. Journal of Econometrics 188(2): 393-420.",
+     "10.1016/j.jeconom.2015.03.007"
+    ],
+    [
+     "Chudik, A., Mohaddes, K., Pesaran, M. H., and Raissi, M. 2016. Long-Run Effects in Large Heterogeneous Panel Data Models with Cross-Sectionally Correlated Errors. Essays in Honor of Aman Ullah: 85-135.",
+     "10.1108/S0731-905320160000036013"
+    ],
+    [
+     "Chudik, A., Pesaran, M. H., and Smith, R. P. 2026. Pooled Bewley Estimator of Long Run Relationships in Dynamic Heterogenous Panels. Econometrics and Statistics 37: 1-25.",
+     "10.1016/j.ecosta.2023.11.001"
+    ],
+    [
+     "de Jong, R. M., and Wagner, M. 2025. Panel cointegrating polynomial regression analysis and an illustration with the environmental Kuznets curve. Econometrics and Statistics 33: 135-165.",
+     "10.1016/j.ecosta.2022.03.005"
+    ],
+    [
+     "De Vos, I., and Everaert, G. 2021. Bias-Corrected Common Correlated Effects Pooled Estimation in Dynamic Panels. Journal of Business & Economic Statistics 39(1): 294-306.",
+     "10.1080/07350015.2019.1654879"
+    ],
+    [
+     "De Vos, I., and Stauskas, O. 2024. Cross-section bootstrap for CCE regressions. Journal of Econometrics 240(1): 105648.",
+     "10.1016/j.jeconom.2023.105648"
+    ],
+    [
+     "De Vos, I., Everaert, G., and Sarafidis, V. 2024. A method to evaluate the rank condition for CCE estimators. Econometric Reviews 43(2-4): 123-155.",
+     "10.1080/07474938.2023.2292383"
+    ],
+    [
+     "Ditzen, J. 2018. Estimating Dynamic Common-Correlated Effects in Stata. The Stata Journal 18(3): 585-617.",
+     "10.1177/1536867X1801800306"
+    ],
+    [
+     "Ditzen, J. 2021. Estimating long-run effects and the exponent of cross-sectional dependence: An update to xtdcce2. Stata Journal 21(3): 687-707.",
+     "10.1177/1536867X211045560"
+    ],
+    [
+     "Eberhardt, M. 2012. Estimating Panel Time-Series Models with Heterogeneous Slopes. Stata Journal 12(1): 61-71.",
+     "10.1177/1536867X1201200105"
+    ],
+    [
+     "Eberhardt, M., and Presbitero, A. F. 2015. Public debt and growth: Heterogeneity and non-linearity. Journal of International Economics 97(1): 45-58.",
+     "10.1016/j.jinteco.2015.04.005"
+    ],
+    [
+     "Giraitis, L., Kapetanios, G., and Marcellino, M. 2021. Time-varying instrumental variable estimation. Journal of Econometrics 224(2): 394-415.",
+     "10.1016/j.jeconom.2020.08.013"
+    ],
+    [
+     "Juodis, A. 2022. A regularization approach to common correlated effects estimation. Journal of Applied Econometrics 37(4): 788-810.",
+     "10.1002/jae.2899"
+    ],
+    [
+     "Kapetanios, G., Pesaran, M. H., and Yamagata, T. 2011. Panels with non-stationary multifactor error structures. Journal of Econometrics 160(2): 326-348.",
+     "10.1016/j.jeconom.2010.10.001"
+    ],
+    [
+     "Lu, X., Su, L., and Ba, Y. 2026. On generalized CCE estimation. Journal of Econometrics 253: 106183.",
+     "10.1016/j.jeconom.2026.106183"
+    ],
+    [
+     "Margaritella, L., and Westerlund, J. 2023. Using information criteria to select averages in CCE. The Econometrics Journal 26(3): 405-421.",
+     "10.1093/ectj/utad009"
+    ],
+    [
+     "Mark, N. C., and Sul, D. 2003. Cointegration Vector Estimation by Panel DOLS and Long-run Money Demand. Oxford Bulletin of Economics and Statistics 65(5): 655-680.",
+     "10.1111/j.1468-0084.2003.00066.x"
+    ],
+    [
+     "Pedroni, P. 2001. Purchasing Power Parity Tests in Cointegrated Panels. Review of Economics and Statistics 83(4): 727-731.",
+     "10.1162/003465301753237803"
+    ],
+    [
+     "Pesaran, M. H. 2006. Estimation and Inference in Large Heterogeneous Panels with a Multifactor Error Structure. Econometrica 74(4): 967-1012.",
+     "10.1111/j.1468-0262.2006.00692.x"
+    ],
+    [
+     "Wagner, M., and Hong, S. H. 2016. Cointegrating polynomial regressions: fully modified OLS estimation and inference. Econometric Theory 32(5): 1289-1315.",
+     "10.1017/S0266466615000213"
+    ],
+    [
+     "Westerlund, J., Petrova, Y., and Norkute, M. 2019. CCE in fixed-T panels. Journal of Applied Econometrics 34(5): 746-761.",
+     "10.1002/jae.2707"
+    ]
+   ]
+  ],
+  [
+   "Panel quantile ARDL",
+   [
+    [
+     "Cho, J. S., Kim, T., and Shin, Y. 2015. Quantile cointegration in the autoregressive distributed-lag modeling framework. Journal of Econometrics 188(1): 281-300.",
+     "10.1016/j.jeconom.2015.05.003"
+    ],
+    [
+     "Galvao, A. F., Juhl, T., Montes-Rojas, G., and Olmo, J. 2018. Testing Slope Homogeneity in Quantile Regression Panel Data with an Application to the Cross-Section of Stock Returns. Journal of Financial Econometrics 16(2): 211-243.",
+     "10.1093/jjfinec/nbx016"
+    ],
+    [
+     "Harding, M., Lamarche, C., and Pesaran, M. H. 2020. Common correlated effects estimation of heterogeneous dynamic panel quantile regression models. Journal of Applied Econometrics 35(3): 294-314.",
+     "10.1002/jae.2753"
+    ],
+    [
+     "Koenker, R., and Bassett, G. 1978. Regression Quantiles. Econometrica 46(1): 33-50.",
+     "10.2307/1913643"
+    ],
+    [
+     "Zhang, M., and Su, L. 2026. CCE Estimation of Heterogeneous Panel Quantile Regression Models with Relatively Small T. Journal of Business & Economic Statistics: 1-62.",
+     "10.1080/07350015.2026.2641575"
+    ]
+   ]
+  ],
+  [
+   "Causality and diagnostics",
+   [
+    [
+     "Born, B., and Breitung, J. 2016. Testing for Serial Correlation in Fixed-Effects Panel Data Models. Econometric Reviews 35(7): 1290-1316.",
+     "10.1080/07474938.2014.976524"
+    ],
+    [
+     "Drukker, D. M. 2003. Testing for Serial Correlation in Linear Panel-data Models. Stata Journal 3(2): 168-177.",
+     "10.1177/1536867X0300300206"
+    ],
+    [
+     "Dumitrescu, E. I., and Hurlin, C. 2012. Testing for Granger non-causality in heterogeneous panels. Economic Modelling 29(4): 1450-1460.",
+     "10.1016/j.econmod.2012.02.014"
+    ],
+    [
+     "Emirmahmutoglu, F., and Köse, N. 2011. Testing for Granger causality in heterogeneous mixed panels. Economic Modelling 28(3): 870-876.",
+     "10.1016/j.econmod.2010.10.018"
+    ],
+    [
+     "Juodis, A., Karavias, Y., and Sarafidis, V. 2021. A homogeneous approach to testing for Granger non-causality in heterogeneous panels. Empirical Economics 60(1): 93-112.",
+     "10.1007/s00181-020-01970-9"
+    ],
+    [
+     "Kónya, L. 2006. Exports and growth: Granger causality analysis on OECD countries with a panel data approach. Economic Modelling 23(6): 978-992.",
+     "10.1016/j.econmod.2006.04.008"
+    ],
+    [
+     "Lin, Z., Li, Q., and Sun, Y. 2014. A consistent nonparametric test of parametric regression functional form in fixed effects panel data models. Journal of Econometrics 178: 167-179.",
+     "10.1016/j.jeconom.2013.08.014"
+    ],
+    [
+     "Ploberger, W., and Krämer, W. 1992. The CUSUM Test with OLS Residuals. Econometrica 60(2): 271-285.",
+     "10.2307/2951597"
+    ]
+   ]
+  ]
+ ],
+ "quantile": [
+  [
+   "Fixed effects",
+   [
+    [
+     "Koenker, R. (2004). Quantile regression for longitudinal data. Journal of Multivariate Analysis 91, 74-89.",
+     "10.1016/j.jmva.2004.05.006"
+    ],
+    [
+     "Lamarche, C. (2010). Robust penalized quantile regression estimation for panel data. Journal of Econometrics 157, 396-408.",
+     "10.1016/j.jeconom.2010.03.042"
+    ],
+    [
+     "Canay, I. A. (2011). A simple approach to quantile regression for panel data. The Econometrics Journal 14, 368-386.",
+     "10.1111/j.1368-423X.2011.00349.x"
+    ],
+    [
+     "Kato, K., Galvao, A. F. and Montes-Rojas, G. (2012). Asymptotics for panel quantile regression models with individual effects. Journal of Econometrics 170, 76-91.",
+     "10.1016/j.jeconom.2012.02.007"
+    ],
+    [
+     "Galvao, A. F. and Kato, K. (2016). Smoothed quantile regression for panel data. Journal of Econometrics 193, 92-112.",
+     "10.1016/j.jeconom.2016.01.008"
+    ],
+    [
+     "Machado, J. A. F. and Santos Silva, J. M. C. (2019). Quantiles via moments. Journal of Econometrics 213, 145-173.",
+     "10.1016/j.jeconom.2019.04.009"
+    ],
+    [
+     "Dhaene, G. and Jochmans, K. (2015). Split-panel jackknife estimation of fixed-effect models. Review of Economic Studies 82, 991-1030.",
+     "10.1093/restud/rdv007"
+    ],
+    [
+     "Arellano, M., Higgins, A. and Weidner, M. (2026). Quantile methods in large panels with fixed effects.",
+     "arXiv:2610.38665"
+    ],
+    [
+     "Chiang, H. D., Galvao, A. F., Wei, C.-M. and Wu, W. B. (2026). Two-way fixed-effects panel quantile regression.",
+     "arXiv:2611.35144"
+    ],
+    [
+     "Chiang, H. D., Galvao, A. F. and Wei, C.-M. (2026). Panel quantile regression with common shocks.",
+     "arXiv:2602.19201"
+    ]
+   ]
+  ],
+  [
+   "Other effects and losses",
+   [
+    [
+     "Abrevaya, J. and Dahl, C. M. (2008). The effects of birth inputs on birthweight: evidence from quantile estimation on panel data. Journal of Business and Economic Statistics 26, 379-397.",
+     "10.1198/073500107000000269"
+    ],
+    [
+     "Bache, S. H. M., Dahl, C. M. and Kristensen, J. T. (2013). Headlights on tobacco road to low birthweight outcomes. Empirical Economics 44, 1593-1633.",
+     "10.1007/s00181-012-0570-8"
+    ],
+    [
+     "Powell, D. (2022). Quantile regression with nonadditive fixed effects. Empirical Economics 63, 2675-2691.",
+     "10.1007/s00181-022-02216-6"
+    ],
+    [
+     "Firpo, S., Fortin, N. M. and Lemieux, T. (2009). Unconditional quantile regressions. Econometrica 77, 953-973.",
+     "10.3982/ECTA6822"
+    ],
+    [
+     "Geraci, M. and Bottai, M. (2014). Linear quantile mixed models. Statistics and Computing 24, 461-479.",
+     "10.1007/s11222-013-9381-9"
+    ],
+    [
+     "Alfò, M., Salvati, N. and Ranalli, M. G. (2017). Finite mixtures of quantile and M-quantile regression models. Statistics and Computing 27, 547-570.",
+     "10.1007/s11222-016-9638-1"
+    ],
+    [
+     "Farcomeni, A. (2012). Quantile regression for longitudinal data based on latent Markov subject-specific parameters. Statistics and Computing 22, 141-152.",
+     "10.1007/s11222-010-9213-0"
+    ],
+    [
+     "Danilevicz, I. M., Reisen, V. A. and Bondon, P. (2024). Expectile and M-quantile regression for panel data. Statistics and Computing 34.",
+     "10.1007/s11222-024-10396-7"
+    ],
+    [
+     "Galvao, A. F. and Wang, L. (2015). Efficient minimum distance estimator for quantile regression fixed effects panel data. Journal of Multivariate Analysis 133, 1-26.",
+     "10.1016/j.jmva.2014.08.007"
+    ],
+    [
+     "Melly, B. and Pons, M. (2026). Minimum distance estimation of quantile panel data models. Working paper.",
+     "10.2139/ssrn.6255272"
+    ],
+    [
+     "Galvao, A. F., Hounyo, U. and Lin, J. (2026). Quantiles of heterogeneous coefficients in observed populations.",
+     "arXiv:2605.01923"
+    ],
+    [
+     "Linden, A. (2026). Quantile regression for panel data with higher-order autoregressive errors.",
+     "arXiv:2612.22660"
+    ]
+   ]
+  ],
+  [
+   "Endogeneity, dynamics, factors, long run",
+   [
+    [
+     "Harding, M. and Lamarche, C. (2009). A quantile regression approach for estimating panel data models using instrumental variables. Economics Letters 104, 133-135.",
+     "10.1016/j.econlet.2009.04.025"
+    ],
+    [
+     "Chernozhukov, V. and Hansen, C. (2006). Instrumental quantile regression inference for structural and treatment effect models. Journal of Econometrics 132, 491-525.",
+     "10.1016/j.jeconom.2005.02.009"
+    ],
+    [
+     "Kaplan, D. M. and Sun, Y. (2017). Smoothed estimating equations for instrumental variables quantile regression. Econometric Theory 33, 105-157.",
+     "10.1017/S0266466615000407"
+    ],
+    [
+     "Galvao, A. F. (2011). Quantile regression for dynamic panel data with fixed effects. Journal of Econometrics 164, 142-157.",
+     "10.1016/j.jeconom.2011.02.016"
+    ],
+    [
+     "Harding, M., Lamarche, C. and Pesaran, M. H. (2020). Common correlated effects estimation of heterogeneous dynamic panel quantile regression models. Journal of Applied Econometrics 35, 294-314.",
+     "10.1002/jae.2753"
+    ],
+    [
+     "Zhang, X. and Su, L. (2026). CCE estimation of heterogeneous panel quantile regression models. Journal of Business and Economic Statistics.",
+     "10.1080/07350015.2026.2641575"
+    ],
+    [
+     "Ando, T. and Bai, J. (2020). Quantile co-movement in financial markets: a panel quantile model with unobserved heterogeneity. Journal of the American Statistical Association 115, 266-279.",
+     "10.1080/01621459.2018.1543598"
+    ],
+    [
+     "Chen, L., Dolado, J. J. and Gonzalo, J. (2021). Quantile factor models. Econometrica 89, 875-910.",
+     "10.3982/ECTA15746"
+    ],
+    [
+     "Belloni, A., Chen, M., Madrid Padilla, O. H. and Wang, Z. (2023). High-dimensional latent panel quantile regression with an application to asset pricing. The Annals of Statistics 51, 96-121.",
+     "10.1214/22-aos2223"
+    ],
+    [
+     "Cho, J. S., Kim, T.-H. and Shin, Y. (2015). Quantile cointegration in the autoregressive distributed-lag modeling framework. Journal of Econometrics 188, 281-300.",
+     "10.1016/j.jeconom.2015.05.003"
+    ]
+   ]
+  ],
+  [
+   "Tests",
+   [
+    [
+     "Demetrescu, M., Hosseinkouchack, M. and Rodrigues, P. M. M. (2023). Tests of no cross-sectional error dependence in panel quantile regressions. Ruhr Economic Papers 1041.",
+     ""
+    ],
+    [
+     "Galvao, A. F., Juhl, T., Montes-Rojas, G. and Olmo, J. (2018). Testing slope homogeneity in quantile regression panel data with an application to the cross-section of stock returns. Journal of Financial Econometrics 16, 211-243.",
+     "10.1093/jjfinec/nbx016"
+    ],
+    [
+     "Yang, Z., Wei, Z. and Cai, Y. (2022). Quantile unit root inference for panel data with common shocks. Economics Letters 219, 110809.",
+     "10.1016/j.econlet.2022.110809"
+    ],
+    [
+     "Corakci, A. and Omay, T. (2023). Is there convergence in renewable energy deployment? Evidence from a new panel unit root test with smooth and sharp structural breaks. Renewable Energy 205, 648-662.",
+     "10.1016/j.renene.2023.01.119"
+    ],
+    [
+     "Chuang, C.-C., Kuan, C.-M. and Lin, H.-Y. (2009). Causality in quantiles and dynamic stock return-volume relations. Journal of Banking and Finance 33, 1351-1360.",
+     "10.1016/j.jbankfin.2009.02.013"
+    ],
+    [
+     "Troster, V. (2018). Testing for Granger-causality in quantiles. Econometric Reviews 37, 850-866.",
+     "10.1080/07474938.2016.1172400"
+    ],
+    [
+     "Koenker, R. and Machado, J. A. F. (1999). Goodness of fit and related inference processes for quantile regression. Journal of the American Statistical Association 94, 1296-1310.",
+     "10.1080/01621459.1999.10473882"
+    ],
+    [
+     "Machado, J. A. F. and Santos Silva, J. M. C. (2000). Glejser's test revisited. Journal of Econometrics 97, 189-202.",
+     "10.1016/S0304-4076(00)00016-6"
+    ],
+    [
+     "Chernozhukov, V., Fernández-Val, I. and Melly, B. (2013). Inference on counterfactual distributions. Econometrica 81, 2205-2268.",
+     "10.3982/ECTA10582"
+    ]
+   ]
+  ],
+  [
+   "Breaks, thresholds, groups, quantile on quantile",
+   [
+    [
+     "Zhang, L., Zhu, Z., Feng, X. and He, Y. (2022). Shrinkage quantile regression for panel data with multiple structural breaks. Canadian Journal of Statistics 50, 820-851.",
+     "10.1002/cjs.11659"
+    ],
+    [
+     "Qu, Z. (2008). Testing for structural change in regression quantiles. Journal of Econometrics 146, 170-184.",
+     "10.1016/j.jeconom.2008.08.006"
+    ],
+    [
+     "Oka, T. and Qu, Z. (2011). Estimating structural changes in regression quantiles. Journal of Econometrics 162, 248-267.",
+     "10.1016/j.jeconom.2011.01.005"
+    ],
+    [
+     "Zhong, W., Wan, C. and Zhang, W. (2022). Estimation and inference for multi-kink quantile regression. Journal of Business and Economic Statistics 40, 1123-1139.",
+     "10.1080/07350015.2021.1901720"
+    ],
+    [
+     "Wan, C., Zhong, W., Zhang, W. and Zou, C. (2023). Multikink quantile regression for longitudinal data with application to progesterone data analysis. Biometrics 79, 747-760.",
+     "10.1111/biom.13667"
+    ],
+    [
+     "Galvao, A. F., Kato, K., Montes-Rojas, G. and Olmo, J. (2014). Testing linearity against threshold effects: uniform inference in quantile regression. Annals of the Institute of Statistical Mathematics 66, 413-439.",
+     "10.1007/s10463-013-0418-9"
+    ],
+    [
+     "Zhang, Y., Wang, H. J. and Zhu, Z. (2019). Quantile-regression-based clustering for panel data. Journal of Econometrics 213, 54-67.",
+     "10.1016/j.jeconom.2019.04.005"
+    ],
+    [
+     "Sim, N. and Zhou, H. (2015). Oil prices, US stock return, and the dependence between their quantiles. Journal of Banking and Finance 55, 1-8.",
+     "10.1016/j.jbankfin.2015.01.013"
+    ],
+    [
+     "Sinha, A. et al. (2023). Green financing of renewable energy generation. Energy Economics 126, 107021.",
+     "10.1016/j.eneco.2023.107021"
+    ],
+    [
+     "Adebayo, T. S., Özkan, O. and Eweade, B. S. (2024). Do energy efficiency R&D investments and information and communication technologies promote environmental sustainability? Journal of Cleaner Production 440, 140832.",
+     "10.1016/j.jclepro.2024.140832"
+    ]
+   ]
+  ],
+  [
+   "Local projections, systems, networks, risk, policy",
+   [
+    [
+     "Jordà, Ò. (2005). Estimation and inference of impulse responses by local projections. American Economic Review 95, 161-182.",
+     "10.1257/0002828053828518"
+    ],
+    [
+     "Adrian, T., Boyarchenko, N. and Giannone, D. (2019). Vulnerable growth. American Economic Review 109, 1263-1289.",
+     "10.1257/aer.20161923"
+    ],
+    [
+     "Adrian, T., Grinberg, F., Liang, N., Malik, S. and Yu, J. (2022). The term structure of growth-at-risk. American Economic Journal: Macroeconomics 14, 283-323.",
+     "10.1257/mac.20180428"
+    ],
+    [
+     "Ando, T., Hoshino, T. and Tsay, R. (2026). Quantile vector autoregression without crossing.",
+     "arXiv:2601.04663"
+    ],
+    [
+     "Chavleishvili, S. and Manganelli, S. (2024). Forecasting and stress testing with quantile vector autoregression. Journal of Applied Econometrics 39, 66-85.",
+     "10.1002/jae.3009"
+    ],
+    [
+     "Montes-Rojas, G. (2019). Multivariate quantile impulse response functions. Journal of Time Series Analysis 40, 739-752.",
+     "10.1111/jtsa.12452"
+    ],
+    [
+     "Zhu, X., Wang, W., Wang, H. and Härdle, W. K. (2019). Network quantile autoregression. Journal of Econometrics 212, 345-358.",
+     "10.1016/j.jeconom.2019.04.034"
+    ],
+    [
+     "Xu, X., Wang, W., Shin, Y. and Zheng, C. (2024). Dynamic network quantile regression model. Journal of Business and Economic Statistics 42, 407-421.",
+     "10.1080/07350015.2022.2093882"
+    ],
+    [
+     "Zhu, Q., Li, W., Zhang, W. and Li, G. (2026). Panel quantile GARCH models under homogeneity. Journal of Business and Economic Statistics 44, 270-281.",
+     "10.1080/07350015.2025.2526418"
+    ],
+    [
+     "Xiao, Z. and Koenker, R. (2009). Conditional quantile estimation for generalized autoregressive conditional heteroscedasticity models. Journal of the American Statistical Association 104, 1696-1712.",
+     "10.1198/jasa.2009.tm09170"
+    ],
+    [
+     "Athey, S. and Imbens, G. W. (2006). Identification and inference in nonlinear difference-in-differences models. Econometrica 74, 431-497.",
+     "10.1111/j.1468-0262.2006.00668.x"
+    ],
+    [
+     "Callaway, B. and Li, T. (2019). Quantile treatment effects in difference in differences models with panel data. Quantitative Economics 10, 1579-1618.",
+     "10.3982/QE935"
+    ],
+    [
+     "Callaway, B., Li, T. and Oka, T. (2018). Quantile treatment effects in difference in differences models under dependence restrictions and with only two time periods. Journal of Econometrics 206, 395-413.",
+     "10.1016/j.jeconom.2018.06.008"
+    ]
+   ]
+  ]
+ ],
+ "var": [
+  [
+   "Classical panel VAR and local projections",
+   [
+    [
+     "Holtz-Eakin, D., W. Newey, and H. S. Rosen. 1988. Estimating vector autoregressions with panel data. Econometrica 56(6): 1371-1395.",
+     "10.2307/1913103"
+    ],
+    [
+     "Arellano, M., and O. Bover. 1995. Another look at the instrumental variable estimation of error-components models. Journal of Econometrics 68(1): 29-51.",
+     "10.1016/0304-4076(94)01642-D"
+    ],
+    [
+     "Blundell, R., and S. Bond. 1998. Initial conditions and moment restrictions in dynamic panel data models. Journal of Econometrics 87(1): 115-143.",
+     "10.1016/S0304-4076(98)00009-8"
+    ],
+    [
+     "Andrews, D. W. K., and B. Lu. 2001. Consistent model and moment selection procedures for GMM estimation with application to dynamic panel data models. Journal of Econometrics 101(1): 123-164.",
+     "10.1016/S0304-4076(00)00077-4"
+    ],
+    [
+     "Abrigo, M. R. M., and I. Love. 2016. Estimation of panel vector autoregression in Stata. Stata Journal 16(3): 778-804.",
+     "10.1177/1536867X1601600314"
+    ],
+    [
+     "Sigmund, M., and R. Ferstl. 2021. Panel vector autoregression in R with the package panelvar. Quarterly Review of Economics and Finance 80: 693-720.",
+     "10.1016/j.qref.2019.01.001"
+    ],
+    [
+     "Jordà, Ò. 2005. Estimation and inference of impulse responses by local projections. American Economic Review 95(1): 161-182.",
+     "10.1257/0002828053828518"
+    ],
+    [
+     "Mei, Z., L. Sheng, and Z. Shi. 2026. Nickell bias in panel local projection: Financial crises are worse than you think. Journal of International Economics: 104210.",
+     "10.1016/j.jinteco.2025.104210"
+    ],
+    [
+     "Driscoll, J. C., and A. C. Kraay. 1998. Consistent covariance matrix estimation with spatially dependent panel data. Review of Economics and Statistics 80(4): 549-560.",
+     "10.1162/003465398557825"
+    ]
+   ]
+  ],
+  [
+   "Cointegration and structural panel VAR",
+   [
+    [
+     "Johansen, S. 1991. Estimation and hypothesis testing of cointegration vectors in Gaussian vector autoregressive models. Econometrica 59(6): 1551-1580.",
+     "10.2307/2938278"
+    ],
+    [
+     "Larsson, R., J. Lyhagen, and M. Löthgren. 2001. Likelihood-based cointegration tests in heterogeneous panels. Econometrics Journal 4(1): 109-142.",
+     "10.1111/1368-423X.00059"
+    ],
+    [
+     "Breitung, J. 2005. A parametric approach to the estimation of cointegration vectors in panel data. Econometric Reviews 24(2): 151-173.",
+     "10.1081/ETC-200067895"
+    ],
+    [
+     "Karaman Örsal, D. D., and A. Arsova. 2017. Meta-analytic cointegrating rank tests for dependent panels. Econometrics and Statistics 2: 61-72.",
+     "10.1016/j.ecosta.2016.10.001"
+    ],
+    [
+     "Arsova, A., and D. D. Karaman Örsal. 2021. A panel cointegrating rank test with structural breaks and cross-sectional dependence. Econometrics and Statistics 17: 107-129.",
+     "10.1016/j.ecosta.2020.05.002"
+    ],
+    [
+     "Bai, J., and S. Ng. 2004. A PANIC attack on unit roots and cointegration. Econometrica 72(4): 1127-1177.",
+     "10.1111/j.1468-0262.2004.00528.x"
+    ],
+    [
+     "Bai, J. 2004. Estimating cross-section common stochastic trends in nonstationary panel data. Journal of Econometrics 122(1): 137-183.",
+     "10.1016/j.jeconom.2003.10.022"
+    ],
+    [
+     "Onatski, A. 2010. Determining the number of factors from empirical distribution of eigenvalues. Review of Economics and Statistics 92(4): 1004-1016.",
+     "10.1162/REST_a_00043"
+    ],
+    [
+     "Ahn, S. C., and A. R. Horenstein. 2013. Eigenvalue ratio test for the number of factors. Econometrica 81(3): 1203-1227.",
+     "10.3982/ECTA8968"
+    ],
+    [
+     "Herwartz, H., and S. Wang. 2024. Statistical identification in panel structural vector autoregressive models based on independence criteria. Journal of Applied Econometrics 39(4): 620-639.",
+     "10.1002/jae.3044"
+    ],
+    [
+     "Jentsch, C., and K. G. Lunsford. 2022. Asymptotically valid bootstrap inference for proxy SVARs. Journal of Business & Economic Statistics 40(4): 1876-1891.",
+     "10.1080/07350015.2021.1990770"
+    ],
+    [
+     "Empting, L. pvars: VAR modeling for heterogeneous panels. R package.",
+     "https://CRAN.R-project.org/package=pvars"
+    ]
+   ]
+  ],
+  [
+   "Bayesian forecasting and multilevel models",
+   [
+    [
+     "Woźniak, T. bpvars: Forecasting with Bayesian panel vector autoregressions. R package.",
+     "https://CRAN.R-project.org/package=bpvars"
+    ],
+    [
+     "Jarociński, M. 2010. Responses to monetary policy shocks in the east and the west of Europe: a comparison. Journal of Applied Econometrics 25(5): 833-868.",
+     "10.1002/jae.1082"
+    ],
+    [
+     "Epskamp, S., L. J. Waldorp, R. Mõttus, and D. Borsboom. 2018. The Gaussian graphical model in cross-sectional and time-series data. Multivariate Behavioral Research 53(4): 453-480.",
+     "10.1080/00273171.2018.1454823"
+    ],
+    [
+     "Epskamp, S. 2020. Psychometric network models from time-series and panel data. Psychometrika 85(1): 206-231.",
+     "10.1007/s11336-020-09697-3"
+    ],
+    [
+     "Hamaker, E. L., R. M. Kuiper, and R. P. P. P. Grasman. 2015. A critique of the cross-lagged panel model. Psychological Methods 20(1): 102-116.",
+     "10.1037/a0038889"
+    ]
+   ]
+  ],
+  [
+   "Panel VAR with cross-sectional dependence",
+   [
+    [
+     "Huang, X. 2008. Panel vector autoregression under cross-sectional dependence. Econometrics Journal 11(2): 219-243.",
+     "10.1111/j.1368-423X.2008.00240.x"
+    ],
+    [
+     "Pedroni, P. 2013. Structural panel VARs. Econometrics 1(2): 180-206.",
+     "10.3390/econometrics1020180"
+    ],
+    [
+     "Empting, L., S. Öztürk, S. Maxand, and K. Wagner. 2026. Inference in panel SVARs with two-way dependence. arXiv:2610.11898.",
+     "https://arxiv.org/abs/2610.11898"
+    ],
+    [
+     "Nazlioglu, S., and C. Karul. 2024. Testing for Granger causality in heterogeneous panels with cross-sectional dependence. Empirical Economics 67(4): 1541-1579.",
+     "10.1007/s00181-024-02589-w"
+    ],
+    [
+     "Rebucci, A. 2010. Estimating VARs with long stationary heterogeneous panels. Economic Modelling 27(5): 1183-1198.",
+     "10.1016/j.econmod.2010.03.001"
+    ],
+    [
+     "Gilhooly, R., M. Weale, and T. Wieladek. 2012. Estimation of short dynamic panels in the presence of cross-sectional dependence and dynamic heterogeneity. External MPC Unit Discussion Paper 38, Bank of England.",
+     ""
+    ],
+    [
+     "Koop, G., and D. Korobilis. 2016. Model uncertainty in panel vector autoregressive models. European Economic Review 81: 115-131.",
+     "10.1016/j.euroecorev.2015.09.006"
+    ],
+    [
+     "Canova, F., and M. Ciccarelli. 2004. Forecasting and turning point predictions in a Bayesian panel VAR model. Journal of Econometrics 120(2): 327-359.",
+     "10.1016/S0304-4076(03)00216-1"
+    ],
+    [
+     "Canova, F., and M. Ciccarelli. 2009. Estimating multicountry VAR models. International Economic Review 50(3): 929-959.",
+     "10.1111/j.1468-2354.2009.00554.x"
+    ],
+    [
+     "Bai, J., and S. Ng. 2002. Determining the number of factors in approximate factor models. Econometrica 70(1): 191-221.",
+     "10.1111/1468-0262.00273"
+    ],
+    [
+     "Phillips, P. C. B. 1995. Fully modified least squares and vector autoregression. Econometrica 63(5): 1023-1078.",
+     "10.2307/2171721"
+    ]
+   ]
+  ],
+  [
+   "Panel quantile VAR",
+   [
+    [
+     "Chavleishvili, S., and S. Manganelli. 2024. Forecasting and stress testing with quantile vector autoregression. Journal of Applied Econometrics 39(1): 66-85.",
+     "10.1002/jae.3009"
+    ],
+    [
+     "Schüler, Y. S. 2020. Deutsche Bundesbank Discussion Paper 14/2020 (co-exceedance identification).",
+     ""
+    ],
+    [
+     "Beutel, J., L. Emter, N. Metiu, E. Prieto, and Y. Schüler. 2025. Journal of International Money and Finance 156: 103342.",
+     "10.1016/j.jimonfin.2025.103342"
+    ],
+    [
+     "Montes-Rojas, G. 2019. Journal of Time Series Analysis 40: 739-752.",
+     "10.1111/jtsa.12452"
+    ],
+    [
+     "White, H., T.-H. Kim, and S. Manganelli. 2015. VAR for VaR. Journal of Econometrics 187: 169-188.",
+     "10.1016/j.jeconom.2015.02.004"
+    ],
+    [
+     "Pesaran, M. H., and R. Smith. 1995. Journal of Econometrics 68: 79-113.",
+     "10.1016/0304-4076(94)01644-F"
+    ],
+    [
+     "Koenker, R. 2004. Journal of Multivariate Analysis 91: 74-89.",
+     "10.1016/j.jmva.2004.05.006"
+    ],
+    [
+     "Kato, K., A. Galvao, and G. Montes-Rojas. 2012. Journal of Econometrics 170: 76-91.",
+     "10.1016/j.jeconom.2012.02.007"
+    ],
+    [
+     "Dhaene, G., and K. Jochmans. 2015. Review of Economic Studies 82: 991-1030.",
+     "10.1093/restud/rdv007"
+    ],
+    [
+     "Harding, M., C. Lamarche, and M. H. Pesaran. 2020. Journal of Applied Econometrics 35: 294-314.",
+     "10.1002/jae.2753"
+    ],
+    [
+     "Chiang, H., A. Galvao, C.-M. Wei, and Wu. 2026. arXiv:2611.35144 (two-way fixed effects).",
+     "https://arxiv.org/abs/2611.35144"
+    ],
+    [
+     "Chiang, H., A. Galvao, and C.-M. Wei. 2026. arXiv:2602.19201 (common-shock inference).",
+     "https://arxiv.org/abs/2602.19201"
+    ],
+    [
+     "Chavleishvili, S., et al. 2026. Journal of Econometrics 256: 106230 (Bayesian structural quantile VAR).",
+     "10.1016/j.jeconom.2026.106230"
+    ],
+    [
+     "Kozumi, H., and G. Kobayashi. 2011. Journal of Statistical Computation and Simulation 81: 1565-1578.",
+     "10.1080/00949655.2010.496117"
+    ],
+    [
+     "Ando, T., T. Hoshino, and R. Tsay. 2026. arXiv:2601.04663 (quantile VAR without crossing).",
+     "https://arxiv.org/abs/2601.04663"
+    ],
+    [
+     "Chen, Shin, and Zheng. 2023. University of Reading Discussion Paper 2023-06 (interactive effects).",
+     ""
+    ],
+    [
+     "Galvao, A., T. Parker, and Z. Xiao. 2024. Journal of Business & Economic Statistics 42: 628-639.",
+     "10.1080/07350015.2023.2210189"
+    ],
+    [
+     "Jordà, Ò. 2005. American Economic Review 95: 161-182.",
+     "10.1257/0002828053828518"
+    ]
+   ]
+  ]
+ ]
+}
