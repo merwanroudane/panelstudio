@@ -11,7 +11,7 @@ P = "session"
 
 
 def header(title, icon, text, ref="", command=""):
-    st.html(f"<div class='pv-head'><h1>{title}</h1><p>{text}</p><div class='pv-ref'>{ref}{' · Stata: <code>' + command + '</code>' if command else ''}</div></div>")
+    st.html(f"<div class='pv-head'><h1>{title}</h1><p>{text}</p><div class='pv-ref'>{ref}{(' · ' if ref else '') + 'Stata: <code>' + command + '</code>' if command else ''}</div></div>")
 
 
 def panel():

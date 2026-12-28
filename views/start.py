@@ -26,7 +26,7 @@ def page_home():
     st.html("""<div class='pv-steps'><div><b>1. Load</b><span>Excel (xlsx, xls), CSV, Stata, SPSS, R, Parquet. One data set serves every family.</span></div>
     <div><b>2. Choose</b><span>A family, then a model, its variables and all of its options. Sensible defaults are already set.</span></div>
     <div><b>3. Run</b><span>Tables, tests and interactive figures appear on the same page.</span></div>
-    <div><b>4. Export</b><span>Excel, Word, LaTeX, and figures at print size: PNG, TIFF, PDF, SVG.</span></div></div>""")
+    <div><b>4. Save</b><span>Word and Excel ready for an article, LaTeX, and figures at print size: PNG, TIFF, PDF, SVG.</span></div></div>""")
     st.markdown(f"#### {n} pages in {len(FAMILIES)} parts")
     for t, (_, _, _, d, G) in zip(st.tabs([f":material/{i}: {t}" for _, t, i, _, _ in FAMILIES], key="home_tabs"), FAMILIES):
         with t:

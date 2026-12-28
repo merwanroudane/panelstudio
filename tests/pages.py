@@ -54,8 +54,9 @@ def test(spec):
             msg += [f"after {a}: {e.message[:300]}\n{''.join(e.stack_trace[-4:])[-700:]}" for e in at.exception]
     if not msg:
         b = [b for b in at.button if b.key and "run" in b.key] or list(at.button)
-        b[0].click()
-        at.run()
+        if b:                                   # the pages that describe the data have no button
+            b[0].click()
+            at.run()
         msg += [f"run: {e.message[:400]}\n{''.join(e.stack_trace[-5:])[-900:]}" for e in at.exception]
     er = [e.value for e in at.error]
     wa = [w.value[:160] for w in at.warning]

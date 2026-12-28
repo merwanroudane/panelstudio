@@ -1,17 +1,24 @@
 """The families and their pages: key, function, title, icon, address, description."""
-from . import (ardl, ardlpost, ardlpre, classic, cs, dummies, dynamic, errnorm, explore, family, feisp, flexi, hetero, hpvar, ivs, mlvar, post, pre, psvar, qardlp, qmodels as qm, qpages as qp, qpre,
+from . import (ardl, ardlpost, ardlpre, classic, cs, dummies, dynamic, errnorm, explore, family, feisp, flexi, hetero, homog, hpvar, ivs, look, mlvar, post, pre, psvar, qardlp, qmodels as qm, qpages as qp, qpre,
                qvarp, robust, static, varcoint, vargmm, varlp)
 
 # key, name, icon, description, groups of pages
 FAMILIES = [
-    ("before", "Before the model", "travel_explore", "For every family: a first look at the data, dependence between units, slopes and unit roots.", [
-      ("Start here", [
+    ("before", "Before the model", "travel_explore", "For every family: figures of every unit and of all units, within and between, correlations, heterogeneity over units and time, dependence and unit roots.", [
+      ("Look at the data", [
+        ("lunits", look.page_units, "Figures of every unit", "grid_view", "every-unit", "One figure for each unit, all its variables together, and the relation with the regressors unit by unit"),
+        ("lall", look.page_all, "All units together", "stacked_line_chart", "all-units", "Paths of all units with mean and median, spread over time, map of units and periods"),
+        ("lwb", look.page_wb, "Within and between", "swap_vert", "within-between", "Tables and figures of the within and the between variation, slopes in both views"),
+        ("lcorr", look.page_corr, "Correlation matrices", "grid_on", "correlations", "Overall, between, within and in differences; unit by unit and period by period"),
+        ("lhet", look.page_het, "Heterogeneity", "scatter_plot", "heterogeneity", "Mean and median over units and over time, box plots, slopes, tests"),
+        ("explore", explore.page_explore, "Distributions, gaps, outliers", "travel_explore", "explore", "Shapes, persistence, groups of units, dependence, missing and outlying values")]),
+      ("First checks", [
         ("which", family.page_which, "Which family?", "alt_route", "family", "Runs the tests that separate the families and says where to go"),
-        ("explore", explore.page_explore, "Explore the panel", "travel_explore", "explore", "Figures of every unit, all units and groups, correlation matrices, cross-sectional dependence, gaps, outlying values"),
         ("collin", pre.page_collin, "Multicollinearity", "join_inner", "collinearity", "VIF within units, condition indices, Farrar-Glauber, Theil"),
         ("outliers", pre.page_outliers, "Outliers and influence", "ads_click", "outliers", "Rows, units and pairs of units that drive the result")]),
       ("Panel tests", [
         ("csd", pre.page_csd, "Cross-section dependence", "hub", "dependence", "CD, CDw, CDw+, CD*, LM tests, the exponent of dependence, dependence at quantiles"),
+        ("homog", homog.page_homog, "Hsiao homogeneity test", "balance", "hsiao", "Homogeneity of slopes and intercepts: F1, F2, F3 in sequence, robust versions, over units and over periods"),
         ("slopes", pre.page_slopes, "Slope homogeneity", "compare_arrows", "slopes", "Swamy, Delta, HAC and bootstrap versions, quantile slopes"),
         ("unitroot", pre.page_unitroot, "Panel unit roots", "trending_flat", "unitroots", "LLC, IPS, Fisher, Breitung, Hadri, CIPS, PANIC, Moon-Perron and quantile tests"),
         ("urbreak", pre.page_urbreak, "Unit roots: breaks, short panels", "broken_image", "unitrootbreaks", "Breaks, Fourier terms, quantiles, fixed-T tests"),

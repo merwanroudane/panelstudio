@@ -31,6 +31,10 @@ The menu on the left shows one part at a time. A page that several studios had i
 | **Quantiles via moments** | **Panel VAR** |
 | ![Quantiles](docs/images/mmqr.png) | ![Impulse responses](docs/images/var.png) |
 
+Before the model: every page shows its results and the bar that saves them for an article.
+
+![Within and between](docs/images/within.png)
+
 The pictures use the simulated examples that come with the app.
 
 ## Use it in four steps
@@ -38,7 +42,7 @@ The pictures use the simulated examples that come with the app.
 1. **Load.** Open the page "Data" and upload a file, or load one of the five simulated examples. Check the unit and the time variable. Create logs, differences or growth rates if you need them, and choose the units and the periods.
 2. **Choose.** The page "Which family?" runs the tests that separate the families and says where to go. Then pick the family in the menu; each one has its own guide or pre-tests.
 3. **Run.** Estimates, tests and figures appear on the same page.
-4. **Export.** Save the tables and the figures at the end of the page.
+4. **Save.** Press **Word**, **Excel** or **Figures** at the top of the results, or use the button under a single table or figure.
 
 ## Run it on your computer
 
@@ -70,13 +74,20 @@ The five simulated examples in `sample_data` describe no real firm, country or m
 | Page | What it does | Stata and R commands with the same methods |
 |---|---|---|
 | **BEFORE THE MODEL** | | |
-| **Start here** | | |
+| **Look at the data** | | |
+| Figures of every unit | One figure for each unit, all its variables together, and the relation with the regressors unit by unit | `xtline`, `twoway, by()` |
+| All units together | Paths of all units with mean and median, spread over time, map of units and periods | `xtline, overlay`; R `panelView` |
+| Within and between | Tables and figures of the within and the between variation, slopes in both views | `xtsum`, `xtreg, be`, `xtreg, fe` |
+| Correlation matrices | Overall, between, within and in differences; unit by unit and period by period | `pwcorr`, `spearman` |
+| Heterogeneity | Mean and median over units and over time, box plots, slopes, tests | `oneway`, `anova`, `kwallis`, `median`, `robvar`; R `plotmeans` |
+| Distributions, gaps, outliers | Shapes, persistence, groups of units, dependence, missing and outlying values | `xtsum`, `xttab`, `xtline`, `xtpretest summary`, `pwcorr`, `xtcd2`; R `panelView`, `plotmeans` |
+| **First checks** | | |
 | Which family? | Runs the tests that separate the families and says where to go |  |
-| Explore the panel | Figures of every unit, all units and groups, correlation matrices, cross-sectional dependence, gaps, outlying values | `xtsum`, `xttab`, `xtline`, `xtpretest summary`, `pwcorr`, `xtcd2`; R `panelView`, `plotmeans` |
 | Multicollinearity | VIF within units, condition indices, Farrar-Glauber, Theil | `xttestpanel vif`, `coldiag2`, `fgtest`, `theilr2` |
 | Outliers and influence | Rows, units and pairs of units that drive the result | `xtinfluence`, `xtlvr2plot`, `xtoutliers`, `xtvsom`, `xtlossf` |
 | **Panel tests** | | |
 | Cross-section dependence | CD, CDw, CDw+, CD*, LM tests, the exponent of dependence, dependence at quantiles | `xtcd2`, `xtcse2`, `xtcsdq`, `xttestpanel csd` |
+| Hsiao homogeneity test | Homogeneity of slopes and intercepts: F1, F2, F3 in sequence, robust versions, over units and over periods | `xtpretest, hsiao robust` |
 | Slope homogeneity | Swamy, Delta, HAC and bootstrap versions, quantile slopes | `xthst`, `xtbhst`, `xtqsh` |
 | Panel unit roots | LLC, IPS, Fisher, Breitung, Hadri, CIPS, PANIC, Moon-Perron and quantile tests | `xtunitroot`, `xtcips`, `xtcipsm`, `xtpanic`, `xtpqroot`, `xtmunitroot`, `xtmixedroot`, `xtboundpanico` |
 | Unit roots: breaks, short panels | Breaks, Fourier terms, quantiles, fixed-T tests | `xtlmbreak`, `xturcoint`, `xtpkpss`, `xtfpanic` |
@@ -220,9 +231,21 @@ The five simulated examples in `sample_data` describe no real firm, country or m
 
 The page "Methods and references" explains how to choose inside each family and lists the papers to cite.
 
-## Export
+## Tables and figures for an article
 
-Excel, Word, LaTeX, a web page with interactive figures, and figure files (PNG, TIFF, PDF, SVG) with the width in centimetres, the resolution, the font and the text size of your choice. Figure files need Google Chrome, Chromium or Microsoft Edge on the computer.
+Every table and every figure can leave the app in a form that suits an article. The bar **Save the results for your article** stands at the top of the results and again at the end of the page:
+
+| Button | What you get |
+|---|---|
+| **Word** | All tables and figures in the order of the page, numbered, with captions and notes. Tables have three rules, wide ones stand on landscape pages, and Word can build the list of tables from the captions |
+| **Excel** | One sheet for each table, with numbers that stay numbers, and one for each figure |
+| **Figures** | A zip archive with PNG, TIFF, PDF or SVG files and a list of the captions |
+| **LaTeX** | `booktabs` tables with captions, labels and notes |
+| **Web page** | Everything in one file, with interactive figures |
+
+**Options** sets the font, the text size, the width in centimetres and the resolution of the figures, the number of the first table and figure, and which items to leave out. **Save this table** and **Save this figure** stand under each table and figure and save it alone; for a figure, **Numbers** gives its points in Excel.
+
+Image files need Google Chrome, Chromium or Microsoft Edge on the computer that runs the app.
 
 ## Worth knowing
 
